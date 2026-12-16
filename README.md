@@ -1,3 +1,13 @@
+> **Archived — superseded by Patch.**
+>
+> This C++ tool patches binary files only. It has been replaced by
+> **Patch**, a Python implementation that patches both binary and text
+> files, driven by the `.ptx` script language, with per-architecture
+> opcode configs and a far larger test suite.
+>
+> This repository is kept read-only for reference. It is no longer
+> maintained and receives no fixes.
+
 # Binary Patcher v2.01
 
 **by Mockba the Borg**
